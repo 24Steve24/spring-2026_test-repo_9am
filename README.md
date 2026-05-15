@@ -1,2 +1,2 @@
-# spring-2026_test-repo_9am
+# spring-2026_test-repo
 repo for testing out using Github
